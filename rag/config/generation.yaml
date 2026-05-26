@@ -1,0 +1,22 @@
+llm:
+  model: gpt-4o
+  max_tokens: 2500
+  temperature_narrative: 0.4
+  temperature_structured: 0.3
+
+retrieval:
+  top_k: 3
+  top_k_fetch: 6
+  example_similarity_min: 0.35
+
+section_matcher:
+  threshold: 0.70
+
+paths:
+  guidelines_dir: data/ims_documents
+  examples_dir: data/ipp_documents
+  rules_dir: data/ims_documents
+  rules_files:
+    - Process_Tailoring_Guideline.docx
+  index_dir: data/vector_indexes
+  template_path: data/templates/ipp_template.docx

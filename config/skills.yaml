@@ -1,0 +1,16 @@
+# Document → agentskills.io pipeline (skill folder names under skills/)
+document_types:
+  IPP:
+    template: data/templates/ipp_template.docx
+    skills:
+      - pm
+      - compliance
+      - review-audit
+
+# Discovery roots (first match wins per skill name)
+skill_roots:
+  - skills
+  - .cursor/skills
+
+# agentskills.io spec
+spec_url: https://agentskills.io/specification
